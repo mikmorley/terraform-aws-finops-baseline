@@ -151,4 +151,4 @@ No modules.
 | <a name="output_schedule_name"></a> [schedule\_name](#output\_schedule\_name) | Name of the EventBridge schedule that runs the report. |
 <!-- END_TF_DOCS -->
 
-Part of [terraform-aws-finops-baseline](https://github.com/mikmorley/terraform-aws-finops-baseline) by [Michael Morley](https://morley.cloud).
+Part of [terraform-aws-finops-baseline](https://github.com/mikmorley/terraform-aws-finops-baseline) by [Michael Morley](https://michael.morley.cloud).
