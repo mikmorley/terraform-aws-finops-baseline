@@ -158,4 +158,4 @@ No modules.
 | <a name="output_topic_name"></a> [topic\_name](#output\_topic\_name) | Name of the SNS topic. |
 <!-- END_TF_DOCS -->
 
-Part of [terraform-aws-finops-baseline](https://github.com/mikmorley/terraform-aws-finops-baseline) by [Michael Morley](https://morley.cloud).
+Part of [terraform-aws-finops-baseline](https://github.com/mikmorley/terraform-aws-finops-baseline) by [Michael Morley](https://michael.morley.cloud).

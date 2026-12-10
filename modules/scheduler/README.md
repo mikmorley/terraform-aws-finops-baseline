@@ -173,4 +173,4 @@ No modules.
 | <a name="output_schedule_names"></a> [schedule\_names](#output\_schedule\_names) | Names of the two EventBridge schedules, keyed by `stop` and `start`. |
 <!-- END_TF_DOCS -->
 
-Part of [terraform-aws-finops-baseline](https://github.com/mikmorley/terraform-aws-finops-baseline) by [Michael Morley](https://morley.cloud).
+Part of [terraform-aws-finops-baseline](https://github.com/mikmorley/terraform-aws-finops-baseline) by [Michael Morley](https://michael.morley.cloud).

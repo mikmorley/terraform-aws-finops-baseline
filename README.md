@@ -247,9 +247,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Author
 
-Created and maintained by [Michael Morley](https://morley.cloud), Platform and DevOps Engineer in Australia.
+Created and maintained by [Michael Morley](https://michael.morley.cloud), Platform and DevOps Engineer in Australia.
 
-- Website: [morley.cloud](https://morley.cloud)
+- Website: [michael.morley.cloud](https://michael.morley.cloud)
 - LinkedIn: [michaelmorleyau](https://www.linkedin.com/in/michaelmorleyau)
 
 Bug reports and ideas go in the GitHub issues.
